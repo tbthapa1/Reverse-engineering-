@@ -1,4 +1,5 @@
 import { projectArtifactFamilyClusteringView } from "./artifactFamilyClusteringView.js";
+import { projectWarcArchiveView } from "./warcArchiveView.js";
 import { projectEvtxArchiveView } from "./evtxArchiveView.js";
 import { projectWebSourceLocationView } from "./webSourceLocationView.js";
 import { projectNativeProcedureReferencesView } from "./nativeProcedureReferencesView.js";
@@ -223,6 +224,7 @@ const retainedViewProjectors: {
   analyze_function: parsed(functionDossierSchema, projectNativeFunctionView),
   inspect_web_network_capture: projectWebNetworkCaptureView,
   inspect_pcap_capture: projectPcapCaptureView,
+  inspect_warc_archive: projectWarcArchiveView,
   inspect_evtx_archive: projectEvtxArchiveView,
   procedure_pseudo_code: projectProcedurePseudocodeView,
   inspect_native_instruction: projectNativeInstructionReferencesView,

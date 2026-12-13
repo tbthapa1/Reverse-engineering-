@@ -34,6 +34,7 @@ import { endpointComparisonSummaryViewResultSchema } from "./summarySchemas/endp
 import { erlangBeamSummaryViewResultSchema } from "./summarySchemas/erlangBeamSummarySchemas.js";
 import { espNvsSummaryViewResultSchema } from "./summarySchemas/espNvsSummarySchema.js";
 import { evmInterfaceSummaryViewResultSchema } from "./summarySchemas/evmInterfaceSummarySchema.js";
+import { warcArchiveSummaryViewResultSchema } from "./summarySchemas/warcArchiveSummarySchema.js";
 import { evtxArchiveSummaryViewResultSchema } from "./summarySchemas/evtxArchiveSummarySchema.js";
 import { featureTraceSummaryViewResultSchema } from "./summarySchemas/featureTraceSummarySchemas.js";
 import { firmwareMmioSummaryViewResultSchema } from "./summarySchemas/firmwareMmioSummarySchema.js";
@@ -115,6 +116,7 @@ const retainedSummaryViewResultSchemas = {
   trace_native_values: nativeValueTraceSummaryViewResultSchema,
   inspect_erlang_beam: erlangBeamSummaryViewResultSchema,
   inspect_devicetree: devicetreeSummaryViewResultSchema,
+  inspect_warc_archive: warcArchiveSummaryViewResultSchema,
   inspect_evtx_archive: evtxArchiveSummaryViewResultSchema,
   inspect_esp_nvs: espNvsSummaryViewResultSchema,
   inspect_firmware_mmio: firmwareMmioSummaryViewResultSchema,

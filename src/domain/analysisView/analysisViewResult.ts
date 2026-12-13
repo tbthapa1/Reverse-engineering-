@@ -299,6 +299,7 @@ const viewResultBase = {
     "trace_native_values",
     "match_native_functions",
     "procedure_references",
+    "inspect_warc_archive",
     "inspect_evtx_archive",
   ] as const satisfies readonly RetainedViewOperationName[]),
 } as const;
