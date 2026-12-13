@@ -1,5 +1,6 @@
 import { readProcessInspectionFile } from "./ProcessInspectionFile.js";
 import { HOST_PLATFORM } from "../platform/HostPlatform.js";
+import { linuxCompatiblePlatform } from "./LinuxCompatibleHost.js";
 import {
   describeSystemPs,
   PROCESS_INVENTORY_PS_ARGUMENTS,
@@ -1218,7 +1219,7 @@ const procfsEntryVanished = (cause: unknown): boolean =>
 
 /** Create the operating-system process inspector for an explicit host context. */
 export const createSystemProcessOwnershipHost = (
-  platform: NodeJS.Platform,
+  hostPlatform: NodeJS.Platform,
   hostEnvironment: NodeJS.ProcessEnv = process.env,
   options: {
     /** Override the compiler executable used by the Darwin native reader. */
@@ -1231,6 +1232,7 @@ export const createSystemProcessOwnershipHost = (
     readonly linuxPsLocations?: readonly string[];
   } = {},
 ): ProcessOwnershipHost => {
+  const platform = linuxCompatiblePlatform(hostPlatform);
   const selectPs = () =>
     resolveSystemPs(
       platform,
